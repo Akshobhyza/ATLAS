@@ -26,7 +26,7 @@ Both motor pairs had reversed wires during testing. One channel also had a loose
 | Left shoulder, s5 | MG996R | One physical servo |
 | Right shoulder, s6 | MG996R | Mirrored with 180 minus the s5 angle |
 
-There are six physical servos and five logical controls. The PCA9685 supplies the servo signals over I2C. The summary reports address 0x40 and an all call address of 0x70. The Pi uses physical pin 3 for SDA and pin 5 for SCL. Physical pin 6, 9, or 14 can provide ground. Physical pin 1 is 3.3 V and pin 2 is 5 V. Check pin numbers before connecting power.
+There are six physical servos and five logical controls. The Pi sends commands to the PCA9685 over I2C. The board generates the servo signals. The summary reports address 0x40 and an all call address of 0x70. The Pi uses physical pin 3 for SDA and pin 5 for SCL. Physical pin 6, 9, or 14 can provide ground. Physical pin 1 is 3.3 V and pin 2 is 5 V. Check pin numbers before connecting power.
 
 The summary does not give the final PCA9685 channel map. An earlier test tool had the gripper and pitch channels swapped. Trace and label each channel before testing.
 
@@ -40,4 +40,4 @@ The Pi camera was mounted about 15 degrees down. Its exact model and height were
 
 The larger servos shook when driven from the Pi GPIO path. The same servos ran smoothly after the PCA9685 was connected. The owner did not install the four spare MG995 servos to get this result. Signal timing or quality was the likely cause. No scope trace was captured to prove the exact cause.
 
-The team also found a release bug, repeated pulse writes, and a possible wrist angle range mismatch. These were separate issues. The shoulder travel still needs calibration. Use the [test checklist](testing.md) before trying full travel.
+The investigation also found a release bug, repeated pulse writes, and a possible wrist angle range mismatch. These were separate issues. The shoulder travel still needs calibration. Use the [test checklist](testing.md) before trying full travel.
