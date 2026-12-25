@@ -1,7 +1,7 @@
 Build,Part,Quantity,Unit,Purchase status,Reference unit USD,Price basis,Source,Notes
 Later,Raspberry Pi 3 Model B+,1,board,Purchased per owner,54.00,Vendor reference,https://www.adafruit.com/product/3775,Pi used for control and camera.
 Later,Pi camera module,1,module,Purchased per owner,29.95,Comparable only,https://www.adafruit.com/product/3100,Price is for a v2 NoIR. Actual camera model not recorded.
-Later,L298N dual motor driver,1,board,Purchased per owner,4.95,Vendor reference,https://www.sparkfun.com/full-bridge-motor-driver-dual-l298n.html,SparkFun board reference. Exact project board not identified.
+Later,L298N dual motor driver,1,board,Purchased per owner,33.75,Comparable only,https://www.robotshop.com/products/seeedstudio-l298-dual-h-bridge-motor-driver,SeeedStudio board reference. Exact project board not identified.
 Later,DC drive motor,2,motor,Purchased per owner,,No verified price,,Motor model and rating not recorded.
 Later,MG90S servo,3,servo,Purchased per owner,9.00,Vendor reference,https://torqpro.com/product/mg90s-analog/,"Gripper, wrist roll and wrist pitch."
 Later,MG996R servo,3,servo,Purchased per owner,11.20,Vendor reference,https://torqpro.com/product/mg996r/,Elbow and both shoulders.
