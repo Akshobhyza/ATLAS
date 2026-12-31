@@ -68,7 +68,6 @@ This robot is not controlled or does include a custom PCB due to the many differ
 
 ## Project image
 
-<img width="1512" height="982" alt="Screenshot 2026-12-31 at 11 33 31 AM" src="https://github.com/user-attachments/assets/890276cb-f32b-492c-b487-4f12b7fb6a9c" />
 <img width="1512" height="982" alt="Screenshot 2026-12-31 at 10 39 41 AM" src="https://github.com/user-attachments/assets/d3a286a5-fc1b-4509-8c25-b086fc480052" />
 <img width="1512" height="982" alt="Screenshot 2026-12-31 at 10 40 07 AM" src="https://github.com/user-attachments/assets/4b7640c4-a27d-4616-ac2b-b01c96a67a0b" />
 <img width="1512" height="982" alt="Screenshot 2026-12-31 at 10 39 35 AM" src="https://github.com/user-attachments/assets/a8cb7704-b455-4b54-8228-9016c4417a32" />
