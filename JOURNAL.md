@@ -3,7 +3,7 @@ title: "ATLAS"
 github: "https://github.com/Akshobhyza/ATLAS"
 description: "Meet ATLAS, an autonomous robot built to find, pickup, and sort objects with absolutely no human control. Combining custom manufacturing, programming, and artificial intelligence, ATLAS is designed as a compact bot made to make your life easier."
 created_at: "2026-08-11"
-total_time: "5h 24m"
+total_time: "6h 42m"
 ---
 
 # August 12, 2026: First journal, CAD
@@ -38,3 +38,13 @@ Update: As required for funding, I made the schematic of the wiring for ATLAS. I
 ![](https://fabricate.hackclub-assets.com/a32f3e967210a8d6a7cf1281aec81ce447eacc27f486a85d695bb241cf559033/image-png/Screenshot%202026-08-20%20at%207.32.49%E2%80%AFPM.png)
 
 **Total time spent: 2h 18m**
+
+# December 31, 2026: Fixed the CAD
+<!-- fabricate:entry 8672 -->
+
+Today I realized that this robotic arm was not going to work because it simply did not have enough strength. it was built with many weak points and was powered only using cheap sg90 servo motors, which did not have the strength or accuracy needed to complete the tasks that I wanted it to do, so I reworked the arm and made it much sturdier and changed the motors to heavy duty MG996R servos because they have almost 8x the torque and are much more accurate under load.
+
+![](https://fabricate.hackclub-assets.com/e30f9875bc37bfdffee73694d7e03ba444834545a6abe01caf73641a45404b58/image-png/Screenshot%202026-12-31%20at%2010.39.35%E2%80%AFAM.png)
+![](https://fabricate.hackclub-assets.com/b1234e69055fd98741b4ac966182f4511717ca69cd10b391f4e260281eb6269c/image-png/Screenshot%202026-12-31%20at%2010.39.41%E2%80%AFAM.png)
+
+**Total time spent: 1h 18m**
