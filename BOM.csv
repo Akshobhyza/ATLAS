@@ -1,33 +1,17 @@
-Build,Part,Quantity,Unit,Purchase status,Reference unit USD,Price basis,Source,Notes
-Later,Raspberry Pi 3 Model B+,1,board,Purchased per owner,54.00,Vendor reference,https://www.adafruit.com/product/3775,Pi used for control and camera.
-Later,Pi camera module,1,module,Purchased per owner,29.95,Comparable only,https://www.adafruit.com/product/3100,Price is for a v2 NoIR. Actual camera model not recorded.
-Later,L298N dual motor driver,1,board,Purchased per owner,33.75,Comparable only,https://www.robotshop.com/products/seeedstudio-l298-dual-h-bridge-motor-driver,SeeedStudio board reference. Exact project board not identified.
-Later,DC drive motor,2,motor,Purchased per owner,,No verified price,,Motor model and rating not recorded.
-Later,MG90S servo,3,servo,Purchased per owner,9.00,Vendor reference,https://torqpro.com/product/mg90s-analog/,"Gripper, wrist roll and wrist pitch."
-Later,MG996R servo,3,servo,Purchased per owner,11.20,Vendor reference,https://torqpro.com/product/mg996r/,Elbow and both shoulders.
-Later,PCA9685 16 channel servo board,1,board,Purchased per owner,14.95,Comparable only,https://www.adafruit.com/product/815,Adafruit board reference. Exact project board not identified.
-Later,12 A rated buck converter,1,converter,Purchased per owner,,No verified price,,Model and output setting need confirmation. See docs/prices.md for a comparable regulator.
-Later,100 uF capacitor,,capacitor,Purchased per owner,0.195,Pack reference,https://www.adafruit.com/product/2193,Test used one and then two in parallel. Final installed count unknown. Reference is $1.95 for 10.
-Later,Custom chassis and wheels,1,set,Purchased per owner,,No verified price,,Existing CAD is from the older build. Material and print cost not recorded.
-Later,Custom arm and gripper,1,set,Purchased per owner,,No verified price,,Existing arm STEP is from the older build.
-Later,Power and signal wiring,1,set,Purchased per owner,,No verified price,,Exact wire lengths and connector counts not recorded.
-Spare,TowerPro MG995 servo,4,servo,Purchased per owner,8.50,Vendor reference,https://www.jsumo.com/mg995-metal-gear-rc-servo-motor-towerpro,Bought as replacements. Not installed or tested.
-Spare,Arduino test board,1,board,Purchased per owner,,No verified price,,Model not recorded. Kept for testing.
-Test,Breadboard supply,1,supply,Purchased per owner,,No verified price,,Reported about 0.8 A during isolated testing. Model unknown.
-Test,Breadboard and jumper wires,1,set,Purchased per owner,,No verified price,,Used during testing. Direct wiring reduced some shaking.
-Older,MG90 servo pack,1,pack of 5,Purchased per owner,18.47,Historical list,https://www.aliexpress.us/item/3256812402518701.html,Older list called these MG90. Exact variant unconfirmed.
-Older,BTS7960 motor driver,4,driver,Purchased per owner,5.40,Historical list,https://www.aliexpress.us/item/3256810111250919.html,"Older list recorded four drivers, one per motor. Not used in the later L298N design."
-Older,Screw terminal block pack,1,pack of 50,Purchased per owner,5.75,Historical list,https://www.aliexpress.us/item/3256811633742862.html,Older list for wiring.
-Older,Silicone tape,1,roll,Purchased per owner,4.30,Historical list,https://www.aliexpress.us/item/3256810005429254.html,Older list for wheel grip.
-Older,On/off switch pack,1,pack of 2,Purchased per owner,3.73,Historical list,https://www.aliexpress.com/ssr/300000512/BundleDeals2,Older list for power switching.
-Older,XT60 connector pack,1,pack,Purchased per owner,6.82,Historical list,https://www.aliexpress.us/item/3256810467314948.html,Older list for battery connections.
-Older,Buck converter pack,1,pack of 5,Purchased per owner,4.75,Historical list,https://www.aliexpress.us/item/3256808492415082.html,Older list for stepping down battery voltage. Model unknown.
-Older,LCD screen,1,screen,Purchased per owner,4.46,Historical list,https://www.aliexpress.us/item/3256812410321021.html,Older list for status display.
-Older,Distance sensor pack,1,pack of 5,Purchased per owner,7.76,Historical list,https://www.aliexpress.us/item/3256808625237519.html,Older list for obstacle sensing. Model unknown.
-Older,M3 screw kit,1,kit,Purchased per owner,7.97,Historical list,https://www.aliexpress.us/item/3256806829044148.html,Older list for assembly.
-Older,LiPo balance charger,1,charger,Purchased per owner,16.99,Historical list,https://www.amazon.com/gp/product/B0FPDJP4GK,Older Amazon listing. Check compatibility with the actual battery.
-Older,11.1 V 3S LiPo battery pack,1,pack of 2,Purchased per owner,37.99,Historical list,https://www.amazon.com/gp/product/B0BYNSH6Q7,Older Amazon listing. Capacity and current rating not recorded.
-Older,Raspberry Pi,1,board,Purchased per owner,,No verified price,,Original README names the Pi. Model not confirmed for this build.
-Older,Arduino UNO R4 WiFi,1,board,Purchased per owner,,Vendor reference,https://store.arduino.cc/products/uno-r4-wifi,Official store showed EUR 30.50. No USD conversion applied.
-Older,Arduino UNO R3,1,board,Removed; purchase unconfirmed,,No verified price,,Removed from the older design. Purchase status not confirmed.
-Older,Camera and custom structure,1,set,Purchased per owner,,No verified price,,Older design used camera and custom hardware. Exact parts and cost not recorded.
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Build,Unit,Purchase status
+Raspberry Pi 3 Model B+,Part,1,54.00,54.00,https://www.amazon.com/dp/B0BNJPL4MW?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3,Raspberry Pi,Paying myself,,Current,board,Purchased per owner
+Pi camera module,Part,1,5.00,5.00,https://www.amazon.in/Raspberry-Pi-Camera-Board/dp/B00L1FOIIS/ref=sr_1_1_sspa?crid=YR2R3E0PMCJ1&dib=eyJ2IjoiMSJ9.edh_v3HfMi1vHzh07S5kfkGaK39depk6wZd2DhZPOHk2iSGJVUN4mvCOw1KL1TSW1leN9DQKqBQEw5zO4zOIU-J8CyoErTWshU3-pYpARG4uhiQdyid9QyjSfC57r1_Q5lduj_ed8kkI1uWDILOVbs8wU4TW5XdeZx7VF-MLRuJxOLf9L5aPRRhYGHUlkIfNdTOTrnQZwcExjGsD6j0hzLnbdc8qOaUlUrmDRVN2E3k.s208AOcxrf0NV1LMH-DBJbfcqeaNiCKw3YicUu-khks&dib_tag=se&keywords=raspberry+pi+camera&nsdOptOutParam=true&qid=1798734209&sprefix=raspberry+pi+came%2Caps%2C213&sr=8-1-spons&aref=OKaFJfzGyG&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1,,Paying myself,,Current,module,Purchased per owner
+L298N dual motor driver,Part,2,3.49,6.98,https://www.amazon.com/dp/B0CR6BX5QL?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_4&th=1,Amazon,Grant,,Current,board,Not yet purchased
+DC drive motor,Part,2,26.99,53.98,https://www.amazon.com/dp/B0H5FS8296?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3&th=1,,Grant,,Current,motor,Not yet purchased
+MG90S servo 6 Pack,Part,1,16.99,16.99,https://www.amazon.com/dp/B09V5BR7J5?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1,Hosyond,Grant,,Current,servo,Not yet purchased
+MG996R servo 6 Pack,Part,2,19.99,39.98,https://www.amazon.com/dp/B0D7PZSBQZ?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1,,Grant,,Current,servo,Not yet purchased
+PCA9685 16 channel servo board,Part,2,6.49,12.98,https://www.amazon.com/dp/B0CRV3MK14?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1,,Grant,,Current,board,Not yet purchased
+12 A rated buck converter,Part,1,17.49,17.49,https://www.amazon.com/dp/B078Q1624B?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1,,Grant,,Current,converter,Not yet purchased
+Custom chassis and wheels,3D printed,1,0.00,0.00,,,Already own,,Current,part,Purchased per owner
+Custom arm and gripper,3D printed,1,0.00,0.00,,,Already own,,Current,part,Purchased per owner
+Power and signal wiring,Part,1,6.99,6.99,https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GD2BWPY/ref=sr_1_1_sspa?crid=1HA68RTSBDKJ2&dib=eyJ2IjoiMSJ9.N9fxbXO3KJMTpQzSENzhvb7XwlsVJQF2amZm-uZ20b3PVwbGPdaMdRS75S4WHoHhUsOTBV_e5a2jiN57X48zATfsSjoIykzJa4vVlUC4mxrbr3KrHYYMvQo87j_KCrG-iIKYt_f6P3bEs5wJQBAtvaYhpV5W0TbqDKzqcD64J4EDycS-1OR37YXP5q2XpxAMYMhvx2aHYUGR2s4aak9_HaUo9Opwo2ewgrBeghs39Po.qx1yeBz7qYSsQFhwM_jw3cYi1SUCjhc3mK614a7XDE4&dib_tag=se&keywords=breadboard%2Bwires&qid=1798733395&sprefix=breadboard%2Bwire%2Caps%2C144&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1,,Already own,,Current,set,Purchased per owner
+TowerPro MG995 servo 4 Pack,Part,1,17.99,17.99,https://www.amazon.com/dp/B07NQJ1VZ2?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1,,Paying myself,,Spare,servo,Purchased per owner
+Distance sensor pack of 5,Part,1,8.65,8.65,https://www.amazon.com/ELEGOO-HC-SR04-Ultrasonic-Distance-MEGA2560/dp/B01COSN7O6/ref=sr_1_4?crid=1XUGNN97X0KE&dib=eyJ2IjoiMSJ9.w-v74CMMP9eRh1BFF5BJ66Qf_iaK_IMMirVMUOIxttWCSthAvgGFaKqgFzl5dB4KUOwhLxUzqejUaOv7U1Aed18XIgWAgDepTd5Vf0npDr595ZMlNgBGq2WJUVKYapCbK7p194H8yirIBE-lcCJxCIyJqox-REXydZCjDmu2NWpupK6cI04hkr_kRFrbvu8PBNvepYawvGlLHMCyGIZI9HNUe5aiWGkbA4Ar975UKGI.5csEkomX63dc_UwkcmvmwjG60wR87ddg8o_4du7fv-4&dib_tag=se&keywords=distance+sensor&qid=1798733762&sprefix=distance+sensor%2Caps%2C138&sr=8-4,,Grant,,Current,pack of 5,Not yet purchased
+M3 screw kit,Part,1,12.99,12.99,https://www.amazon.com/Fgruh-750PCS-Assortment-Washers-Assorted/dp/B0FGV5FCBN/ref=sr_1_3?crid=2ORUZDM6BL86C&dib=eyJ2IjoiMSJ9.cPekTjkEYdRojQiPp36UK7WoodzT_JegW3qmbXPI0Od9pqMMNH6xQ2xJ39wQQvUch1wYJcJDorKCPvzRwmWH-sV8QaEADApfJJRNUnF3DTbbrJQvnh1LXd-6I22Dm8myp7OQA5JzmwjPQk8r2fXaUhssl76X6zvAe26BS23SWgs8WV4wbH6EEVX6ihrhcalyUC4QbfEfiquC70B_812WWgD-fJnqVG81guVbcOKeeHE.4O29MpkgNRZIceQbGnS709S31ysnkkr6MjuyWGSS5Bc&dib_tag=se&keywords=m3%2Bscrew%2Bkit&qid=1798733805&sprefix=m3%2Bscrew%2Bkit%2Caps%2C141&sr=8-3&th=1,,Paying myself,,Current,kit,Not yet purchased
+Total,,,,254.02,,,,,,,
+Grant total,,,,157.05,,,,,,,
