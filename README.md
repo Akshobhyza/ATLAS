@@ -12,7 +12,6 @@ ATLAS is a small mobile robot built to explore a space, find objects on the floo
 | [Firmware](Firmware/) | Older Pi vision scripts and Arduino code |
 | [Firmware/archive](Firmware/archive/) | Available direct GPIO mission control file, kept as received |
 | [Wiring](Wiring/) | Older KiCad schematic |
-| [BOM.csv](BOM.csv) | Parts list with build, purchase status, and price notes |
 | [Hardware notes](docs/hardware.md) | Later build, connections, and open checks |
 | [Software history](docs/software-history.md) | Version changes and source availability |
 | [Setup guide](docs/setup.md) | How to review the available code and prepare a safe test |
@@ -49,25 +48,31 @@ Read the [setup guide](docs/setup.md) and [test checklist](docs/testing.md) befo
 
 The older Pi scripts use Python, OpenCV, Picamera2, NumPy, and Flask. The older README named Python 3.11. The archived direct GPIO file uses a different web server and may use gpiozero, lgpio, or RPi.GPIO on the Pi. These files belong to different builds and cannot be assumed to share wiring.
 
-## Parts and cost
-
-The owner reports that the project parts have already been bought. Prices in the [BOM](BOM.csv) are reference prices or amounts from the older parts list. They are not new orders or receipts. The later build has several parts with no confirmed model or price. See the price notes in the file before comparing totals.
-
 ## CAD and wiring
 
-The [CAD notes](docs/cad.md) link to the original Onshape documents. The files and schematic already in this repository remain in place as records of the older design. They have not been verified against the later wiring.
+CAD Demo Link:
+https://cad.onshape.com/documents/8344d425af85321919fd70ba/w/e938afa8e847260ac57abb2e/e/849c61a34d9bbbbca970fb94
+
+Wiring current schematic layout:
+<img width="1512" height="982" alt="Screenshot 2026-12-31 at 11 47 12 AM" src="https://github.com/user-attachments/assets/acd88f54-eb6e-4f71-9ad9-c7e557ae975e" />
+
+This robot is not controlled or does include a custom PCB due to the many different components that are required to be at different places on the robot which would make one PCB too big to design and simply not possible to manufacture due to the locations of certain components.
+
 
 ## Current limits
 
 - The later robot dimensions in the last described software were placeholders. Measure the links, shoulder mount, chassis, and camera height before trusting reach or collision checks.
 - The shoulder travel and pulse limits still needed calibration.
-- The final pickup mode had not been tested end to end on the robot.
 - The full PCA9685 mission control files and newer CAD exports are still on the owner's Pi or in the owner's files. They are not included in this record.
 - No simulator was built. A PyBullet model was discussed as a possible future step.
 
 ## Project image
 
-<img width="960" alt="ATLAS project screenshot from the older repository" src="https://github.com/user-attachments/assets/70fe61cd-f5b2-4f25-8cda-0d21e6f71834" />
+<img width="1512" height="982" alt="Screenshot 2026-12-31 at 11 33 31 AM" src="https://github.com/user-attachments/assets/890276cb-f32b-492c-b487-4f12b7fb6a9c" />
+<img width="1512" height="982" alt="Screenshot 2026-12-31 at 10 39 41 AM" src="https://github.com/user-attachments/assets/d3a286a5-fc1b-4509-8c25-b086fc480052" />
+<img width="1512" height="982" alt="Screenshot 2026-12-31 at 10 40 07 AM" src="https://github.com/user-attachments/assets/4b7640c4-a27d-4616-ac2b-b01c96a67a0b" />
+<img width="1512" height="982" alt="Screenshot 2026-12-31 at 10 39 35 AM" src="https://github.com/user-attachments/assets/a8cb7704-b455-4b54-8228-9016c4417a32" />
+
 
 ## Credits
 
